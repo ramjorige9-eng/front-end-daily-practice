@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Campus Dashboard</title>
+    <link rel="stylesheet" href="LabExperiment4.css">
+</head>
+<body>
+
+    <header>
+        <h1>My University</h1>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Events</a>
+            <a href="#">Clubs</a>
+            <a href="#">Services</a>
+        </nav>
+
+        <button onclick="changeTheme()">Dark Mode</button>
+    </header>
+
+    <h2>Smart Campus Dashboard</h2>
+
+    <div class="container">
+
+        <div class="card">
+            <h3>Campus Events</h3>
+            <p>Upcoming college events.</p>
+        </div>
+
+        <div class="card">
+            <h3>Student Clubs</h3>
+            <p>Join your favourite clubs.</p>
+        </div>
+
+        <div class="card">
+            <h3>Announcements</h3>
+            <p>Latest college updates.</p>
+        </div>
+
+        <div class="card">
+            <h3>Campus Services</h3>
+            <p>Library and other services.</p>
+        </div>
+
+    </div>
+
+    <script src="LabExperiment4.js"></script>
+
+</body>
+</html>

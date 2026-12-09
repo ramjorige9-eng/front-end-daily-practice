@@ -1,0 +1,106 @@
+:root {
+    --bg-color: white;
+    --text-color: black;
+    --card-color: lightblue;
+    --main-color: blue;
+}
+
+[data-theme="dark"] {
+    --bg-color: black;
+    --text-color: white;
+    --card-color: gray;
+    --main-color: orange;
+}
+
+body {
+    background: var(--bg-color);
+    color: var(--text-color);
+    font-family: Arial;
+    margin: 0;
+    transition: 0.5s;
+}
+
+header {
+    background: var(--main-color);
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+h2 {
+    text-align: center;
+    margin: 30px;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    padding: 20px;
+    container-type: inline-size;
+}
+
+.card {
+    background: var(--card-color);
+    color: var(--text-color);
+    padding: 30px;
+    border-radius: 10px;
+    transition: 0.5s;
+    animation: move 1s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.container:has(.card:hover) {
+    border: 2px solid orange;
+}
+
+button {
+    padding: 10px;
+    cursor: pointer;
+}
+
+@keyframes move {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@container (max-width: 400px) {
+    .card {
+        padding: 10px;
+    }
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+    }
+
+    .container {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation: none;
+        transition: none;
+    }
+}
